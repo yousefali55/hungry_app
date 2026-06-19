@@ -1,0 +1,11 @@
+{
+    "@@locale": "en",
+    "welcomeBack": "Welcome back!",
+    "enterBelow": "Enter your details below",
+    "email": "Email",
+    "password": "Password",
+    "forgetPassword" : "Forgot Password?",
+    "logIn": "Log In",
+    "dontHaveAccount": "Don't have an account?",
+    "signUp": "Sign Up"
+}

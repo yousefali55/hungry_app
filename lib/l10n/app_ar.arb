@@ -1,0 +1,12 @@
+{
+    "@@locale": "ar",
+    "welcomeBack": "مرحبًا بعودتك!",
+    "enterBelow": "أدخل تفاصيلك أدناه",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة السر",
+    "forgetPassword" : "هل نسيت كلمة السر؟",
+    "logIn": "سجل!",
+    "dontHaveAccount": "ليس لديك حساب؟",
+    "signUp": "إشترك!"
+
+}
